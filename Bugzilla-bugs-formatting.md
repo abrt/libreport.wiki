@@ -76,3 +76,6 @@ The literal text line to be added to Bugzilla comment. Can be empty. (IOW: empty
 
     %attach:: -comment,-reason,-reported_to,-event_log,%multiline,\
         coredump,%binary
+
+### Default configuration files
+https://github.com/abrt/libreport/blob/master/src/plugins/bugzilla_format.conf
