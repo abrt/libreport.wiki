@@ -78,4 +78,5 @@ The literal text line to be added to Bugzilla comment. Can be empty. (IOW: empty
         coredump,%binary
 
 ### Default configuration files
-https://github.com/abrt/libreport/blob/master/src/plugins/bugzilla_format.conf
+- initial bug formatting: https://github.com/abrt/libreport/blob/master/src/plugins/bugzilla_format.conf
+- additional bug comments formatting: https://github.com/abrt/libreport/blob/master/src/plugins/bugzilla_formatdup.conf 
