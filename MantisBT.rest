@@ -52,3 +52,14 @@ Installing MantisBT
 6. Follow the instructions of the install script (For more details see MantisBT manual http://www.mantisbt.org/manual/admin.install.new.html)
 
 7. Once it is installed, you can log to the mantisBT as administrator (Username: 'administrator' Password: 'root')
+
+**note:**
+In case, there is MantisBT timezone warning, you have to specify ``date.timezone`` in the /etc/php.ini file.  For example for Prague we modify section ``[date]`` in php.ini as follows::
+::
+[Date]
+; Defines the default timezone used by the date functions
+; http://php.net/date.timezone
+date.timezone = "Europe/Prague"
+
+See list of supported timezones:
+http://php.net/manual/en/timezones.php
