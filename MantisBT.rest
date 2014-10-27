@@ -35,9 +35,9 @@ PHP can be installed as follows
 
 Installing MantisBT
 -------------------
-1. Download MantisBt from the official web site http://www.mantisbt.org/download.php
-2. Copy the downloaded file to the /var/www/html/
-3. Extract the file as follows
+* Download MantisBt from the official web site http://www.mantisbt.org/download.php
+* Copy the downloaded file to the /var/www/html/
+* Extract the file as follows
 ::
     tar -xzf mantisbt-1.2.x.tar.gz
 
