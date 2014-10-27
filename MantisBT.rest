@@ -49,7 +49,7 @@ Installing MantisBT
 ::
     http://localhost/mantisbt/admin/install.php
 
-6. Follow the instructions of the install script (For more details see MantisBT manual http://www.mantisbt.org/manual/admin.install.new.html)
+6. Follow the instructions of the install script (For more details see MantisBT manual       http://www.mantisbt.org/manual/admin.install.new.html)
 
 7. Once it is installed, you can log to the mantisBT as administrator (Username: 'administrator' Password: 'root')
 
@@ -60,6 +60,10 @@ In case, there is MantisBT timezone warning, you have to specify ``date.timezone
     ; Defines the default timezone used by the date functions
     ; http://php.net/date.timezone
     date.timezone = "Europe/Prague"
+
+To apply the changes, you must restart appache. You can do this as follows
+::
+    sudo systemctl restart httpd
 
 See list of supported timezones:
 http://php.net/manual/en/timezones.php
