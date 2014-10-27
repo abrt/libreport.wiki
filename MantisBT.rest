@@ -61,7 +61,7 @@ In case, there is MantisBT timezone warning, you have to specify ``date.timezone
     ; http://php.net/date.timezone
     date.timezone = "Europe/Prague"
 
-To apply the changes, you must restart appache. You can do this as follows
+To apply the changes, you must restart apache. You can do this as follows
 ::
     sudo systemctl restart httpd
 
