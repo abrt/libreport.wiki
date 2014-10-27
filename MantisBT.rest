@@ -45,7 +45,7 @@ Installing MantisBT
 ::
     mv mantisbt-1.2.x mantisbt
 
-5. Fro your web browser execute the installation scrips as follows (where localhost is your server address)
+5. From your web browser execute the installation scrips as follows (where localhost is your server address)
 ::
     http://localhost/mantisbt/admin/install.php
 
