@@ -35,8 +35,8 @@ PHP can be installed as follows
 
 Installing MantisBT
 -------------------
-1. Download MantisBt from the official web site http://www.mantisbt.org/download.php
-2. Copy the downloaded file to the /var/www/html/
+1. Download MantisBt from the official web site ``http://www.mantisbt.org/download.php``
+2. Copy the downloaded file to the ``/var/www/html/``
 3. Extract the file as follows
 ::
     tar -xzf mantisbt-1.2.x.tar.gz
@@ -51,10 +51,10 @@ Installing MantisBT
 
 6. Follow the instructions of the install script (For more details see MantisBT manual       http://www.mantisbt.org/manual/admin.install.new.html)
 
-7. Once it is installed, you can log to the mantisBT as administrator (Username: 'administrator' Password: 'root')
+7. Once it is installed, you can log to the mantisBT as administrator (Username: ``'administrator'`` Password: ``'root'``)
 
 **note:**
-In case, there is MantisBT timezone warning, you have to specify ``date.timezone`` in the /etc/php.ini file.  For example for Prague we modify section ``[date]`` in php.ini as follows
+In case, there is MantisBT timezone warning, you have to specify ``date.timezone`` in the ``/etc/php.ini`` file.  For example for Prague we modify section ``[date]`` in php.ini as follows
 ::
     [Date]
     ; Defines the default timezone used by the date functions
