@@ -47,5 +47,7 @@ Installing MantisBT
 
 5. From your web browser execute the installation scrips as follows (where localhost is your server address)
     http://localhost/mantisbt/admin/install.php
+
 6. Follow the instructions of the install script (For more details see MantisBT manual http://www.mantisbt.org/manual/admin.install.new.html)
+
 7. Once it is installed, you can log to the mantisBT as administrator (Username: administrator Password: root)
