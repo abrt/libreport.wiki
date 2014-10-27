@@ -1,11 +1,16 @@
-# Features of MantisBT reporter
+MantisBT
+********
+Features of MantisBT reporter
+=============================
 * find duplicate bug issue
 * create new bug issue
 * upload and attach file to the already created issue
 * add new comment to the existing bug issue
 
-# Installing MantisBT on Linux
-## Server Software Requirements installing
+Installing MantisBT on Linux
+============================
+Server Software Requirements installing
+---------------------------------------
 Mantis Bug Tracker requires webserver, PHP and Database. In this case were used Apache webserver, MySQL database and operating system Fedora 21.
 
 Apache can be installed as follows
@@ -28,7 +33,8 @@ PHP can be installed as follows
 ::
     sudo yum install php php-mysql
 
-## Installing MantisBT
+Installing MantisBT
+-------------------
 1. Download MantisBt from the official web site http://www.mantisbt.org/download.php
 2. Copy the downloaded file to the /var/www/html/
 3. Extract the file as follows
