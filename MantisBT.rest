@@ -97,9 +97,9 @@ To create MantisBT issue is required to enter these dates:
 
 * Project
     Name of project (CentOS-6, CentOS-7) - ABRT dd - os_info (it is the
-    same as REDHAT_BUGZILLA_PRODUCT + REDHAT_BUGZILLA_PRODUCT_VERSION for  
-    Bugzilla) it is need to add this information to the
-    ``/etc/os-release``
+same as REDHAT_BUGZILLA_PRODUCT + REDHAT_BUGZILLA_PRODUCT_VERSION for  
+Bugzilla) it is need to add this information to the
+``/etc/os-release``
 
 * Category - ABRT dd: component (the same as component for Bugzilla)
 
