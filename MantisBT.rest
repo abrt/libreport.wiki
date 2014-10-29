@@ -96,16 +96,16 @@ Required fields
 To create MantisBT issue is required to enter these dates:
 
 * Project - name of project (CentOS-6, CentOS-7) - ABRT dd - os_info (it is the
-    same as REDHAT_BUGZILLA_PRODUCT + REDHAT_BUGZILLA_PRODUCT_VERSION for
-    Bugzilla) it is need to add this information to the
-    ``/etc/os-release``
+same as REDHAT_BUGZILLA_PRODUCT + REDHAT_BUGZILLA_PRODUCT_VERSION for
+Bugzilla) it is need to add this information to the
+``/etc/os-release``
 
 * Category - ABRT dd: component (the same as component for Bugzilla)
 
 * Summary - The same as for bugzilla, depends on the configured format for the 
-* summary. Summary format for Bugzilla is defined in the
-* ``/etc/libreport/plugins/bugzilla_format.conf``. ABRT dd: (for Bugzilla)-
-* pkg_name, crash_function, reason
+summary. Summary format for Bugzilla is defined in the
+``/etc/libreport/plugins/bugzilla_format.conf``. ABRT dd: (for Bugzilla)-
+pkg_name, crash_function, reason
 
 * Description - the same as for Bugzilla.
 
