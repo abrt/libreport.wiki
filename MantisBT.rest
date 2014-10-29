@@ -70,8 +70,7 @@ http://php.net/manual/en/timezones.php
 
 Installing CentOs 7
 ===================
-1. Download CentOS 7 NetInstall image
-I used Czech Republic Brno University of Technology mirror
+1. Download CentOS 7 NetInstall image. (i used Czech Republic Brno University of Technology mirror)
 ::
     http://merlin.fit.vutbr.cz/mirrors/centos/7/isos/x86_64/CentOS-7.0-1406-x86_64-NetInstall.iso
 
