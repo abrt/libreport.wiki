@@ -81,3 +81,38 @@ Installing CentOs 7
 During installation is need enable and configure network and also define instalation source. (i used ``http://mirror.centos.org/centos/7/os/x86_64/`` installation source). For more information see this webpage
 ::
     http://www.if-not-true-then-false.com/2014/centos-7-netinstall-guide/
+
+
+Creating a MantisBT report issue
+================================
+In this section it is described what information must be filled and what
+information are optional to create Mantis Bug Tracker issue. Also described
+what files from problem data directory created by ABRT (see
+https://rmarko.fedorapeople.org/abrt-python/properties.html)
+are related to those information.
+
+Required fields
+---------------
+To create MantisBT issue is required to enter these dates:
+
+* Project - name of project (CentOS-6, CentOS-7) - ABRT dd - os_info (it is the
+same as REDHAT_BUGZILLA_PRODUCT + REDHAT_BUGZILLA_PRODUCT_VERSION for
+Bugzilla) it is need to add this information to the
+``/etc/os-release``
+
+* Category - ABRT dd: component (the same as component for Bugzilla)
+
+* Summary - The same as for bugzilla, depends on the configured format for the 
+summary. Summary format for Bugzilla is defined in the
+``/etc/libreport/plugins/bugzilla_format.conf``. ABRT dd: (for Bugzilla)-
+pkg_name, crash_function, reason
+
+*Description - the same as for Bugzilla.
+
+Optional fields
+---------------
+It is possible to fill these following optional items:
+* Platform - ABRT dd: architecture
+* OS - ABRT dd: os_info (REDHAT_BUGZILLA_PRODUCT for Bugzilla)
+* OS Version - ABRT dd: os_info (REDHAT_BUGZILLA_PRODUCT_VERSION for Bugzilla)
+* Product Version - ???
