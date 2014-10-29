@@ -99,8 +99,7 @@ To create MantisBT issue is required to enter these dates.
 
 * ``Category`` - ABRT dd: component (the same as component for Bugzilla)
 
-* ``Summary`` - The same as for bugzilla, depends on the configured format for the summary. Summary format for Bugzilla is defined in the ``/etc/libreport/plugins/bugzilla_format.conf``. ABRT dd: (for Bugzilla)-
-pkg_name, crash_function, reason
+* ``Summary`` - The same as for bugzilla, depends on the configured format for the summary. Summary format for Bugzilla is defined in the ``/etc/libreport/plugins/bugzilla_format.conf``. ABRT dd (for Bugzilla): pkg_name, crash_function, reason
 
 * ``Description`` - the same as for Bugzilla.
 
