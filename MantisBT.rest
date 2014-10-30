@@ -2,10 +2,20 @@ MantisBT
 ********
 Features of MantisBT reporter
 =============================
-* find duplicate bug issue
-* create new bug issue
-* upload and attach file to the already created issue
-* add new comment to the existing bug issue
+This section describes the desired features of the mantis reporter. Also describes the methods from MantisBt API and possible solutions which will be used in every of these features in this plugin.
+
+create new bug issue
+--------------------
+MantisBT API methods - mc_issue_add, mc_issue_attachment_add, (mc_issue_note_add)
+
+find duplicate bug issue
+------------------------
+MantisBT API methods - 
+upload and attach file to the already created issue
+---------------------------------------------------
+
+add new comment to the existing bug issue
+-----------------------------------------
 
 Creating a MantisBT report issue
 ================================
