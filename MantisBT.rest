@@ -7,82 +7,6 @@ Features of MantisBT reporter
 * upload and attach file to the already created issue
 * add new comment to the existing bug issue
 
-Installing MantisBT on Linux
-============================
-Server Software Requirements installing
----------------------------------------
-Mantis Bug Tracker requires webserver, PHP and Database. In this case were used Apache webserver, MySQL database and operating system Fedora 21.
-
-Apache can be installed as follows
-::
-    sudo yum install httpd
-
-to start Apache type follows
-::
-    sudo systemctl start httpd
-
-MySQL can be installed as follows
-::
-    sudo yum install mysql mysql-server
-
-and start it by command
-::
-    sudo systemctl start mysqld
-
-PHP can be installed as follows
-::
-    sudo yum install php php-mysql
-
-Installing MantisBT
--------------------
-1. Download MantisBt from the official web site ``http://www.mantisbt.org/download.php``
-2. Copy the downloaded file to the ``/var/www/html/``
-3. Extract the file as follows
-::
-    tar -xzf mantisbt-1.2.x.tar.gz
-
-4. You can rename the folder to something simlier. For example
-::
-    mv mantisbt-1.2.x mantisbt
-
-5. From your web browser execute the installation scrips as follows (where localhost is your server address)
-::
-    http://localhost/mantisbt/admin/install.php
-
-6. Follow the instructions of the install script (For more details see MantisBT manual       http://www.mantisbt.org/manual/admin.install.new.html)
-
-7. Once it is installed, you can log to the mantisBT as administrator (Username: ``'administrator'`` Password: ``'root'``)
-
-**note:**
-In case, there is MantisBT timezone warning, you have to specify ``date.timezone`` in the ``/etc/php.ini`` file.  For example for Prague we modify section ``[date]`` in php.ini as follows
-::
-    [Date]
-    ; Defines the default timezone used by the date functions
-    ; http://php.net/date.timezone
-    date.timezone = "Europe/Prague"
-
-To apply the changes, you must restart apache. You can do this as follows
-::
-    sudo systemctl restart httpd
-
-See list of supported timezones:
-http://php.net/manual/en/timezones.php
-
-Installing CentOs 7
-===================
-1. Download CentOS 7 NetInstall image. (i used Czech Republic Brno University of Technology mirror)
-::
-    http://merlin.fit.vutbr.cz/mirrors/centos/7/isos/x86_64/CentOS-7.0-1406-x86_64-NetInstall.iso
-
-2. Create CentOS installation medium from downloaded image and boot from it.
-3. In CentOs grub menu select Install CentOS and follow installation instruction.
-
-**note:**
-During installation is need enable and configure network and also define instalation source. (i used ``http://mirror.centos.org/centos/7/os/x86_64/`` installation source). For more information see this webpage
-::
-    http://www.if-not-true-then-false.com/2014/centos-7-netinstall-guide/
-
-
 Creating a MantisBT report issue
 ================================
 In this section it is described what information must be filled and what
@@ -95,11 +19,14 @@ Required fields
 ---------------
 To create MantisBT issue is required to enter these dates.
 
-* ``Project`` - Name of project (CentOS-6, CentOS-7) - ABRT dd - os_info (it is the same as REDHAT_BUGZILLA_PRODUCT + REDHAT_BUGZILLA_PRODUCT_VERSION for Bugzilla) it is need to add this information to the ``/etc/os-release``
+* ``Project`` - Name of project (CentOS-6, CentOS-7) - ABRT dd - os_info (it is the same as REDHAT_BUGZILLA_PRODUCT + REDHAT_BUGZILLA_PRODUCT_VERSION for Bugzilla) It is necessary to negotiate with CentOS add the CentOs Bug Tracker product name to the ``/etc/os-release``
 
-* ``Category`` - ABRT dd: component (the same as component for Bugzilla)
+* ``Category`` - ABRT dd: component (Field ``Category`` is similar to the filed ``component`` in Bugzilla)
 
-* ``Summary`` - The same as for bugzilla, depends on the configured format for the summary. Summary format for Bugzilla is defined in the ``/etc/libreport/plugins/bugzilla_format.conf``. ABRT dd (for Bugzilla): pkg_name, crash_function, reason
+* ``Summary`` - 
+
+
+The same as for bugzilla, depends on the configured format for the summary. Summary format for Bugzilla is defined in the ``/etc/libreport/plugins/bugzilla_format.conf``. ABRT dd (for Bugzilla): pkg_name, crash_function, reason
 
 * ``Description`` - the same as for Bugzilla.
 
