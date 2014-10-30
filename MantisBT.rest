@@ -11,6 +11,7 @@ MantisBT API methods - mc_issue_add, mc_issue_attachment_add, (mc_issue_note_add
 find duplicate bug issue
 ------------------------
 MantisBT API methods - 
+
 upload and attach file to the already created issue
 ---------------------------------------------------
 
