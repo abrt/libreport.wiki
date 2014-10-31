@@ -1,5 +1,7 @@
-MantisBT
-********
+MantisBT reporter
+*****************
+
+#################################################################################
 Features of MantisBT reporter
 =============================
 This section describes the desired features of the mantis reporter. Also describes the methods from MantisBt API and possible solutions which will be used in every of these features in this plugin.
@@ -43,6 +45,6 @@ Optional fields
 It is possible to fill these following optional items.
 
 * ``Platform`` - ABRT dd: architecture
-* ``OS`` - ABRT dd: os_info 
-* ``OS Version`` - ABRT dd: os_info
+* ``OS`` - ABRT dd: related to NAME item from os_info
+* ``OS Version`` - ABRT dd: related to VERSION item from os_info
 * ``Product Version`` - ???
