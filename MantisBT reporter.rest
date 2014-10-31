@@ -1,7 +1,7 @@
 MantisBT reporter
 *****************
 
-#################################################################################
+
 Features of MantisBT reporter
 =============================
 This section describes the desired features of the mantis reporter. Also describes the methods from MantisBt API and possible solutions which will be used in every of these features in this plugin.
