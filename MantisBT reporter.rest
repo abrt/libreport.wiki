@@ -72,15 +72,15 @@ and items of the MantisBT and relationship between them.
 +---------------------------+------------------------------+
 | Bugzilla                  | MantisBT                     |
 +===========================+==============================+
-| *Product                  | * Project (OS + OS Version)  |
+| *Product                  | *Project (OS + OS Version)   |
 +---------------------------+------------------------------+
-| * Component               | * Category                   |
+| *Component                | *Category                    |
 +---------------------------+------------------------------+
-| * Version                 | OS Version                   |
+| *Version                  | OS Version                   |
 +---------------------------+------------------------------+
-| * Summary                 | * Summary                    |
+| *Summary                  | *Summary                     |
 +---------------------------+------------------------------+
-| Description               | * Description                |
+| Description               | *Description                 |
 +---------------------------+------------------------------+
 | Severity                  | Severity                     |
 +---------------------------+------------------------------+
