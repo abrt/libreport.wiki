@@ -1,27 +1,43 @@
-MantisBT reporter
+Function of the MantisBT reporter has to be similar to function of the
+reporter-bugzilla. Therefore, in the first part it is described how the reporter-bugzilla works.
+
+How the reporter-bugzilla works
+===============================
+The reporter-bugzilla searches for potential duplicate reports by looking for a
+bug report with matching 'Component', 'Product' and 'Whiteboard'
+equals to 'abrt_hash:$(duphash)'. In the case there were found some potential
+duplicates, 'Product version' is added to the query parameters and another
+search is performed. This second search returns a duplicate bug report if
+exists.  If no duplicate bug report exist the new bug report is created (id of
+duplicate report are attached as a comment to this new bug report).
+reporter-bugzilla can also fill the Bugzilla URL field with an URL to another
+bug tracker (e.g. ABRT Server report URL) (see --tracker command line
+argument) and add a new comments and attachments to the bug report.
+
+The main functions of the reporter-bugzilla
+-------------------------------------------
+* find duplicate and potential duplicate bug reports
+* create a new bug report
+* add comment to existing bug report
+* add attachment to existing bug report
+* add URL to another bug tracker (e.g. ABRT Server)
+
+
+MantisBt reporter
 *****************
+MantisBT reporter should provide the same functionality as the
+reporter-bugzilla. This section provides information and implementation details
+of the main required functions of the MantisBT reporter which are related to
+the main reporter-bugzilla functions.
+
+note: In the MantisBT is a bug report named as a report issue.
+
+find duplicate and potential duplicate report issue
+===================================================
 
 
-Features of MantisBT reporter
-=============================
-This section describes the desired features of the mantis reporter. Also describes the methods from MantisBt API and possible solutions which will be used in every of these features in this plugin.
-
-create new bug issue
---------------------
-MantisBT API methods - mc_issue_add, mc_issue_attachment_add, (mc_issue_note_add)
-
-find duplicate bug issue
-------------------------
-MantisBT API methods - 
-
-upload and attach file to the already created issue
----------------------------------------------------
-
-add new comment to the existing bug issue
------------------------------------------
-
-Creating a MantisBT report issue
-================================
+create a new report issue
+=========================
 In this section it is described what information must be filled and what
 information are optional to create Mantis Bug Tracker issue. Also described
 what files from problem data directory created by ABRT (see
@@ -48,3 +64,50 @@ It is possible to fill these following optional items.
 * ``OS`` - ABRT dd: related to NAME item from os_info
 * ``OS Version`` - ABRT dd: related to VERSION item from os_info
 * ``Product Version`` - ???
+
+The following table describes items of the Bugzilla
+and items of the MantisBT and relationship between them.
+
++---------------------------+------------------------------+
+| Bugzilla                  | MantisBT                     |
++===========================+==============================+
+| * Product                 | * Project (OS + OS Version)  |
++---------------------------+------------------------------+
+| * Component               | * Category                   |
++---------------------------+------------------------------+
+| * Version                 | OS Version                   |
++---------------------------+------------------------------+
+| * Summary                 | * Summary                    |
++---------------------------+------------------------------+
+| Description               | * Description                |
++---------------------------+------------------------------+
+| Severity                  | Severity                     |
++---------------------------+------------------------------+
+| Hardware                  | Platform                     |
++---------------------------+------------------------------+
+| OS                        | OS                           |
++---------------------------+------------------------------+
+|                           | Reproducibility              |
++---------------------------+------------------------------+
+|                           | Priority                     |
++---------------------------+------------------------------+
+|                           | Steps To Reproduce           |
++---------------------------+------------------------------+
+|                           | Additional Information       |
++---------------------------+------------------------------+
+|                           | View Status                  |
++---------------------------+------------------------------+
+
+(* = Required Field)
+
+add comment to existing report issue
+====================================
+TODO
+
+add attachment to existing report issue
+=======================================
+TODO
+
+add URL to another bug tracker (e.g. ABRT Server)
+=================================================
+TODO
