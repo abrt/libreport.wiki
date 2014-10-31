@@ -22,9 +22,9 @@ The main functions of the reporter-bugzilla
 * add attachment to existing bug report
 * add URL to another bug tracker (e.g. ABRT Server)
 
-=================
+
 MantisBt reporter
-=================
+`````````````````
 MantisBT reporter should provide the same functionality as the
 reporter-bugzilla. This section provides information and implementation details
 of the main required functions of the MantisBT reporter which are related to
