@@ -59,9 +59,9 @@ To apply the changes, you must restart apache. You can do this as follows
 See list of supported timezones:
 http://php.net/manual/en/timezones.php
 
-SOAP API
+MantiBT SOAP API
 --------
-To ensure correct functionality of SOAP API you must instal php extension php-soap, for example as follows
+To ensure correct functionality of SOAP API you must install php extension ``php-soap``, for example as follows
 ::
     sudo yum install php-soap
 
