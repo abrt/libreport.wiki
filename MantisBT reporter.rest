@@ -99,6 +99,8 @@ and items of the MantisBT and relationship between them.
 
 (* = Required Field)
 
+Comparison of problem description in the Bugzilla and MantisBT.
+In the Bugzilla is a description of the problem associated with Description field. This field contains the following informations:
 Bugzilla bug description template:
 ```
 Description of problem:
@@ -123,6 +125,8 @@ Expected results:
 
 Additional info:
 ```
+
+In the MantisBT is this field dividet into three, namely ``Description``, ``Steps To Reproduce`` and ``Additional Information``.
 
 Add comment to existing report issue
 ------------------------------------
