@@ -80,5 +80,5 @@ from suds.client import Client
 url = "https://bugs.centos.org/api/soap/mantisconnect.php?wsdl"
 client = Client(url)
 bug_id = 1234
-result = client.service.mc_issue_get("username", "password", 1234)
+result = client.service.mc_issue_get("username", "password", bug_id)
 ```
