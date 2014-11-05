@@ -100,8 +100,7 @@ and items of the MantisBT and relationship between them.
 (* = Required Field)
 
 Comparison of problem description in the Bugzilla and MantisBT.
-In the Bugzilla is a description of the problem associated with Description field. This field contains the following informations:
-Bugzilla bug description template:
+In the Bugzilla is a description of the problem associated with Description field. This field contains the following template:
 ```
 Description of problem:
 
