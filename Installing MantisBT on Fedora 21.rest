@@ -71,7 +71,8 @@ After this install is necessary to restart apache server as follows
 
 This prevents MantisBT error ``'Error Type: SYSTEM NOTICE'``
 
-SOAP API documentation::
+SOAP API documentation
+::
     https://bugs.centos.org/api/soap/mantisconnect.php?wsdl
 
 Python SOAP API example using suds:
