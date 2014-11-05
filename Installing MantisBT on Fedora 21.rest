@@ -60,7 +60,7 @@ See list of supported timezones:
 http://php.net/manual/en/timezones.php
 
 MantisBT SOAP API
------------------
+=================
 To ensure correct functionality of SOAP API you must install php extension ``php-soap``, for example as follows
 ::
     sudo yum install php-soap
@@ -71,3 +71,14 @@ After this install is necessary to restart apache server as follows
 
 This prevents MantisBT error ``'Error Type: SYSTEM NOTICE'``
 
+SOAP API documentation::
+    https://bugs.centos.org/api/soap/mantisconnect.php?wsdl
+
+Python SOAP API example using suds:
+```
+from suds.client import Client
+url = "https://bugs.centos.org/api/soap/mantisconnect.php?wsdl"
+client = Client(url)
+bug_id = 1234
+result = client.service.mc_issue_get("username", "password", 1234)
+```
