@@ -90,8 +90,6 @@ and items of the MantisBT and relationship between them.
 +---------------------------+------------------------------+
 |                           | Reproducibility              |
 +---------------------------+------------------------------+
-|                           | Priority                     |
-+---------------------------+------------------------------+
 |                           | Steps To Reproduce           |
 +---------------------------+------------------------------+
 |                           | Additional Information       |
@@ -100,6 +98,31 @@ and items of the MantisBT and relationship between them.
 +---------------------------+------------------------------+
 
 (* = Required Field)
+
+Bugzilla bug description template:
+```
+Description of problem:
+
+
+Version-Release number of selected component (if applicable):
+
+
+How reproducible:
+
+
+Steps to Reproduce:
+1.
+2.
+3.
+
+Actual results:
+
+
+Expected results:
+
+
+Additional info:
+```
 
 Add comment to existing report issue
 ------------------------------------
