@@ -44,6 +44,7 @@ There are a few problems:
     2. There is no field where to store the abrt_hash:$(duphash) as in the Bugzilla Whiteboard.
 
 Ad 1
+
 In MantisBT SOAP API are only defined methods to filter report issues based on predefined filters which are stored in database. There is no method to add new filter to database. These filters are not definable.
 
 Create a new report issue
