@@ -35,9 +35,16 @@ the main reporter-bugzilla functions.
 
 note: In the MantisBT is a bug report named as a report issue.
 
-Find duplicate and potential duplicate report issue
+Find duplicate and potential duplicate report issues
 ---------------------------------------------------
-TODO
+To find duplicate and potential duplicate report issues we need a function from Mantis SOAP API which is able to find desired report issues based on defined information (namely: 'Category', 'Project', 'OS Version' and abrt_hash:$(duphash)).
+
+There are a few problems:
+1. There is no MantisBT SOAP API function for search by defined parameters.
+2. There is no field where to store the abrt_hash:$(duphash) as in the Bugzilla Whiteboard.
+
+Ad 1
+In MantisBT SOAP API are only defined methods to filter report issues based on predefined filters which are stored in database. There is no method to add new filter to database. These filters are not definable.
 
 Create a new report issue
 -------------------------
