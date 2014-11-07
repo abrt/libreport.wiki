@@ -137,7 +137,7 @@ Additional info:
 
 In the MantisBT is this field dividet into three, namely ``Description``, ``Steps To Reproduce`` and ``Additional Information``.
 
-To implement this functionality will be used method ``mc_issue_add`` from the MantisBT SOAP API. This method has three arguments ('username', 'password', 'issue'), where 'username' and 'password' are a string and 'issue' is a IssueData type (see https://bugs.centos.org/api/soap/mantisconnect.php?wsdl). This method returns ``id`` of new created report issue.
+To implement this functionality will be used method ``mc_issue_add`` from the MantisBT SOAP API. This method has three arguments ('username', 'password', 'issue'), where 'username' and 'password' are strings and 'issue' is a IssueData type (see https://bugs.centos.org/api/soap/mantisconnect.php?wsdl). This method returns ``id`` of new created report issue.
 
 Example of adding a new issue via MantisBT SOAP API using Python
 ```
@@ -158,7 +158,7 @@ issue_id = client.service.mc_issue_add($username, $password, issue)
 
 Add comment to existing report issue
 ------------------------------------
-In the mantisBT is comment called as **note**. To add note to existing report issues will be used method ``mc_issue_note_add``. This method has a four arguments ('username', 'password', 'issue_id' and 'note'). For more information see bugs.centos.org/api/soap/mantisconnect.php?wsd). Where 'username', 'password' are a string, 'issue_is' is a integer and note is a IssueNoteData type. This method returns id of created note.
+In the mantisBT is comment called as **note**. To add note to existing report issues will be used method ``mc_issue_note_add``. This method has a four arguments ('username', 'password', 'issue_id' and 'note'). For more information see bugs.centos.org/api/soap/mantisconnect.php?wsd). Where 'username', 'password' are strings, 'issue_is' is a integer and note is a IssueNoteData type. This method returns id of created note.
 
 Example of adding a new note to an existing issue via MantisBT SOAP API using Python
 ```
@@ -175,8 +175,8 @@ note_id = client.service.mc_issue_note_add($username, $password, $issue_id, note
 
 Add attachment to existing report issue
 ---------------------------------------
-
+To add attachment to existing report issue will be used method ``mc_issue_attachment_add``. This method has six arguments ('username', 'password', 'issue_id', 'name', 'file_type' and 'content'), where 'username', 'password', 'name' and 'file_type' are strings, 'isuue_id' is an integer and 'content' is base64Binary type.
 
 Add URL to another bug tracker (e.g. ABRT Server)
 -------------------------------------------------
-TODO
+There is no URL field in the MantisBT like in the Bugzilla. There is a possibility use 'Additional information' field to store URLs to another bug trackers (e.g. ABRT Server report URL). This information is added at the time of creating report issue so in the case of using 'Additional information' field is used method ``mc_issue_add``.
