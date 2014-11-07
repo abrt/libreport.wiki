@@ -175,7 +175,7 @@ note_id = client.service.mc_issue_note_add($username, $password, $issue_id, note
 
 Add attachment to existing report issue
 ---------------------------------------
-TODO
+
 
 Add URL to another bug tracker (e.g. ABRT Server)
 -------------------------------------------------
