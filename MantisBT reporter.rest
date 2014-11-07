@@ -158,7 +158,7 @@ issue_id = client.service.mc_issue_add($username, $password, issue)
 
 Add comment to existing report issue
 ------------------------------------
-TODO
+In the mantisBT is comment called as **note**. To add note to existing report issues will be used method ``mc_issue_note_add``. This method has a four arguments ('username', 'password', 'issue_id' and 'note'). For more information see bugs.centos.org/api/soap/mantisconnect.php?wsd). Where 'username', 'password' are a string, 'issue_is' is a integer and note is a IssueNoteData type. This method returns id of created note.
 
 Add attachment to existing report issue
 ---------------------------------------
