@@ -47,7 +47,7 @@ Ad 1
 In MantisBT SOAP API are only defined methods to filter report issues based on predefined filters which are stored in database. There is no method to add new filter to database or edit an existing one. These filters are not parameterizable. There is a possibility to create a patch to MantisBT which adds a new SOAP API method for searching within report issues by defined parameters (for inspiration see https://www.mantisbt.org/forums/viewtopic.php?f=4&t=4666&p=12038&hilit=soap+search#p12038) and negotiate with CentOS BT in order to apply this patch. It is also the possibility to create a bug for discussion on this topic with people from the CentOs BT.
 
 Ad 2
-It is possible to define a custom field (e.g. 'Abrt Hash') or use an existing field 'Additional Information'. In the first case it is necessaru to negotiate with CentOS BT added this custom field.
+It is possible to define a custom field (e.g. 'Abrt Hash') or use an existing field 'Additional Information'. In the first case it is necessaru to negotiate with CentOS BT added this custom field. In the second case the 'Additional information' field is sometime used for other purposes. For example are there some url, versions of other packages that were used in crash time, some bash commands.
 
 Create a new report issue
 -------------------------
@@ -136,6 +136,25 @@ Additional info:
 ```
 
 In the MantisBT is this field dividet into three, namely ``Description``, ``Steps To Reproduce`` and ``Additional Information``.
+
+To implement this functionality will be used method ``mc_issue_add`` from the MantisBT SOAP API. This method has three arguments ('username', 'password', 'issue'), where 'username' and 'password' are a string and 'issue' is a IssueData type (see https://bugs.centos.org/api/soap/mantisconnect.php?wsdl). This method returns ``id`` of new created report issue.
+
+Example of adding a new issue via MantisBT SOAP API using Python
+```
+from suds.client import Client
+
+url = "http://localhost/mantisbt/api/soap/mantisconnect.php?wsdl"
+client = Client(url)
+
+issue = client.factory.create('IssueData')
+issue.project.name = $project_name
+issue.project.id = $project_id
+issue.summary = $summary
+issue.description = $description
+issue.category = $category
+
+issue_id = client.service.mc_issue_add($username, $password, issue)
+```
 
 Add comment to existing report issue
 ------------------------------------
