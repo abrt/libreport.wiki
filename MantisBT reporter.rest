@@ -137,7 +137,35 @@ Additional info:
 
 In the MantisBT is this field dividet into three, namely ``Description``, ``Steps To Reproduce`` and ``Additional Information``.
 
+**Formatting fields**
 
+In this section is described formatting of some string fields (namely: 'Summary', 'Description', 'Steps To Reproduce' and 'Additional information'). There is one problem that must be solved and it is Formalize bug formatting API (see https://github.com/abrt/libreport/issues/303). 
+
+* Summary field
+Formatting of 'Summary' field for the Bugzilla is configured in the /etc/libreport/plugins/bugzilla_format.conf config file. For the MantisBT will be used the same format as for the Bugzilla (definition formatting: ``[abrt] %pkg_name%[[: %crash_function%()]][[: %reason%]][[: TAINTED %tainted_short%]]``). 
+
+* Description field
+In case the field 'Additional information' will be used for store URLs to another servers (see section Add URL to another bug tracker) we will use the same formatting as for the Bugzilla that already contains Aditional info section. The default formatting for Bugzilla Description field is follows:
+```
+Description of problem:: %bare_comment
+
+Version-Release number of selected component:: %bare_package
+
+Additional info:: \
+    -pkg_arch,-pkg_epoch,-pkg_name,-pkg_release,-pkg_version,\
+    -component,-architecture,\
+    -analyzer,-count,-duphash,-uuid,-abrt_version,\
+    -username,-hostname,-os_release,-os_info,\
+    -time,-pid,-pwd,-last_occurrence,-ureports_counter,\
+    %reporter,\
+    %oneline
+
+Truncated backtrace:: %bare_%short_backtrace
+```
+
+
+* Step To Reproduce
+In the Bugzilla is not used Step for reproduce description. **TODO**
 
 To implement this functionality will be used method ``mc_issue_add`` from the MantisBT SOAP API. This method has three arguments ('username', 'password', 'issue'), where 'username' and 'password' are strings and 'issue' is a IssueData type (see https://bugs.centos.org/api/soap/mantisconnect.php?wsdl). This method returns ``id`` of new created report issue.
 
