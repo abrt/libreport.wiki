@@ -148,7 +148,9 @@ Fields formatting
 In this section is described formatting of some string fields (namely: 'Summary', 'Description', 'Steps To Reproduce' and 'Additional information').
 
 * Summary field
-Formatting of 'Summary' field for the Bugzilla is configured in the /etc/libreport/plugins/bugzilla_format.conf config file. For the MantisBT will be used the same format as for the Bugzilla (formatting definition: ``[abrt] %pkg_name%[[: %crash_function%()]][[: %reason%]][[: TAINTED %tainted_short%]]``). 
+Formatting of 'Summary' field for the Bugzilla is configured in the /etc/libreport/plugins/bugzilla_format.conf config file. For the MantisBT will be used the same format as for the Bugzilla (formatting definition: ``[abrt] %pkg_name%[[: %crash_function%()]][[: %reason%]][[: TAINTED %tainted_short%]]``). For example the summary for will-crash package on the Bugzilla is follows:
+::
+    [abrt] will-crash-0.5-2.fc20: main: Process /usr/bin/will_segfault was killed by signal 11 (SIGSEGV) 
 
 * Description field
 In case the field 'Additional information' will be used to store URLs to another servers (see section Add URL to another bug tracker) we will use the same formatting as for the Bugzilla that already contains Aditional info section. The default formatting for Bugzilla Description field is follows:
