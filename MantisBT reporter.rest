@@ -146,7 +146,7 @@ In the MantisBT is this field dividet into three, namely ``Description``, ``Step
 
 Fields formatting
 ~~~~~~~~~~~~~~~~~
-In this section is described formatting of some string fields (namely: 'Summary', 'Description', 'Steps To Reproduce' and 'Additional information'). There is one problem that must be solved and it is Formalize bug formatting API (see https://github.com/abrt/libreport/issues/303). 
+In this section is described formatting of some string fields (namely: 'Summary', 'Description', 'Steps To Reproduce' and 'Additional information').
 
 * Summary field
 Formatting of 'Summary' field for the Bugzilla is configured in the /etc/libreport/plugins/bugzilla_format.conf config file. For the MantisBT will be used the same format as for the Bugzilla (formatting definition: ``[abrt] %pkg_name%[[: %crash_function%()]][[: %reason%]][[: TAINTED %tainted_short%]]``). 
@@ -173,6 +173,9 @@ Truncated backtrace:: %bare_%short_backtrace
 
 * Step To Reproduce
 In the Bugzilla is not used Step to reproduce description so we do not use the 'Step To Reproduce' field in the MantisBT too.
+
+**note**
+There is one problem that must be solved and it is Formalize bug formatting API (see https://github.com/abrt/libreport/issues/303). 
 
 SOAP API Methods
 ~~~~~~~~~~~~~~~~
