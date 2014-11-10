@@ -56,7 +56,8 @@ what files from problem data directory created by ABRT (see
 https://rmarko.fedorapeople.org/abrt-python/properties.html)
 are related to those information.
 
-**Required fields**
+Required fields
+~~~~~~~~~~~~~~~
 To create MantisBT issue is required to enter these dates:
 
 * ``Project`` - Name of project (CentOS-6, CentOS-7) - ABRT dd - os_info (it is similar to the REDHAT_BUGZILLA_PRODUCT + REDHAT_BUGZILLA_PRODUCT_VERSION for Bugzilla) It is necessary to negotiate with CentOS add the CentOs Bug Tracker product name to the ``/etc/os-release``
@@ -67,7 +68,8 @@ To create MantisBT issue is required to enter these dates:
 
 * ``Description`` - Content of this fields is similar to the Bugzilla field Description.
 
-**Optional fields**
+Optional fields
+~~~~~~~~~~~~~~~
 It is possible to fill these following optional items:
 
 * ``Platform`` - ABRT dd: architecture
@@ -166,7 +168,8 @@ Truncated backtrace:: %bare_%short_backtrace
 * Step To Reproduce
 In the Bugzilla is not used Step to reproduce description so we do not use the 'Step To Reproduce' field in the MantisBT too.
 
-**SOAP API Methods**
+SOAP API Methods
+~~~~~~~~~~~~~~~~
 
 To implement this functionality will be used method ``mc_issue_add`` from the MantisBT SOAP API. This method has three arguments ('username', 'password', 'issue'), where 'username' and 'password' are strings and 'issue' is a IssueData type (see https://bugs.centos.org/api/soap/mantisconnect.php?wsdl). This method returns ``id`` of new created report issue.
 
