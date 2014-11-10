@@ -93,22 +93,28 @@ and items of the MantisBT and relationship between them.
 +---------------------------+------------------------------+
 | Description               | *Description                 |
 +---------------------------+------------------------------+
-| Severity                  | Severity                     |
+| Severity                  | **Severity                   |
 +---------------------------+------------------------------+
 | Hardware                  | Platform                     |
 +---------------------------+------------------------------+
-| OS                        | OS                           |
+| **OS                      | OS                           |
 +---------------------------+------------------------------+
-|                           | Reproducibility              |
+|                           | **Reproducibility            |
 +---------------------------+------------------------------+
-|                           | Steps To Reproduce           |
+|                           | **Steps To Reproduce         |
 +---------------------------+------------------------------+
 |                           | Additional Information       |
 +---------------------------+------------------------------+
-|                           | View Status                  |
+|                           | **View Status                |
++---------------------------+------------------------------+
+|                           | Product Version              |
++---------------------------+------------------------------+
+|                           | **Priority                   |
 +---------------------------+------------------------------+
 
+
 (* = Required Field)
+(** = Abrt does not use this field)
 
 Comparison of problem description in the Bugzilla and MantisBT.
 In the Bugzilla is a description of the problem associated with Description field. This field contains the following template:
