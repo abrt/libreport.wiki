@@ -167,6 +167,8 @@ Truncated backtrace:: %bare_%short_backtrace
 * Step To Reproduce
 In the Bugzilla is not used Step to reproduce description so we do not use the 'Step To Reproduce' field in the MantisBT too.
 
+**SOAP API Methods**
+
 To implement this functionality will be used method ``mc_issue_add`` from the MantisBT SOAP API. This method has three arguments ('username', 'password', 'issue'), where 'username' and 'password' are strings and 'issue' is a IssueData type (see https://bugs.centos.org/api/soap/mantisconnect.php?wsdl). This method returns ``id`` of new created report issue.
 
 Example of adding a new issue via MantisBT SOAP API using Python
