@@ -114,6 +114,7 @@ and items of the MantisBT and relationship between them.
 
 
 (* = Required Field)
+
 (** = Abrt does not use this field)
 
 Comparison of problem description in the Bugzilla and MantisBT.
