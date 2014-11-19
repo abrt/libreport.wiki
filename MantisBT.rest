@@ -1,6 +1,6 @@
 MantisBT reporter
 *****************
-~~kkkk~~
+
 Function of the MantisBT reporter has to be similar to function of the
 reporter-bugzilla. Therefore, in the first part it is described how the reporter-bugzilla works.
 
@@ -214,6 +214,9 @@ Thread no. 1 (1 frames)
  #0 f at will_stackoverflow.c:5
 ```
 
+**final solution**
+The field 'Additional information' will NOT be used to store URLs to another servers because there will be a new custom field to store URLs to another servers. (see http://lists.centos.org/pipermail/centos-devel/2014-November/012370.html). Field 'Additional information' in the MantisBT will be used to store section 'Additional info' from the Bugzilla's 'Description' field.
+
 * Step To Reproduce
 In the Bugzilla is not used Step to reproduce description so we do not use the 'Step To Reproduce' field in the MantisBT too.
 
@@ -266,3 +269,6 @@ To add attachment to existing report issue will be used method ``mc_issue_attach
 Add URL to another bug tracker (e.g. ABRT Server)
 -------------------------------------------------
 There is no URL field in the MantisBT like in the Bugzilla. There is a possibility use 'Additional information' field to store URLs to another bug trackers (e.g. ABRT Server report URL). This information is added at the time of creating report issue. In the case of using 'Additional information' field is used method mc_issue_add.
+
+**final solution**
+The field 'Additional information' will NOT be used to store URLs to another servers because there will be a new custom field to store URLs to another servers. (see http://lists.centos.org/pipermail/centos-devel/2014-November/012370.html).
