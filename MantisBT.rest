@@ -250,7 +250,7 @@ Add attachment to existing report issue
 ---------------------------------------
 To add attachment to existing report issue will be used method ``mc_issue_attachment_add``. This method has six arguments ('username', 'password', 'issue_id', 'name', 'file_type' and 'content'), where 'username', 'password', 'name' and 'file_type' are strings, 'isuue_id' is an integer and 'content' is base64Binary type.
 
-In the case we want to add a text attachment to existing issue it is necessary to encode this text to the base64 format before it sends.
+if we want to add a text attachment to existing issue, it is necessary to encode this text to the base64 format before it sends.
 
 Add URL to another bug tracker (e.g. ABRT Server)
 -------------------------------------------------
