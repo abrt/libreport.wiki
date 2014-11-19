@@ -1,10 +1,12 @@
 MantisBT plugin
 ***************
+See 
+    http://lists.centos.org/pipermail/centos-devel/2014-November/012370.html
 
 To ensure a similar functionality as the reporter-bugzilla is necessary to create two plugins to the MantisBT:
 
-    1) Add custom fields (abrt_hash and URL)
-    2) Add SOAP API method for searching within MantisBT issues by specified parameters
+1. Add custom fields (abrt_hash and URL)
+2. Add SOAP API method for searching within MantisBT issues by specified parameters
 
 Ad 1
 
