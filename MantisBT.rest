@@ -156,7 +156,13 @@ Formatting of 'Summary' field for the Bugzilla is configured in the /etc/librepo
     [abrt] will-crash-0.5-2.fc20: main: Process /usr/bin/will_segfault was killed by signal 11 (SIGSEGV) 
 
 * Description field
-In case the field 'Additional information' will be used to store URLs to another servers (see section Add URL to another bug tracker) we will use the same formatting as for the Bugzilla that already contains Aditional info section. The default formatting for Bugzilla Description field is follows:
+In case the field 'Additional information' will be used to store URLs to another servers (see section Add URL to another bug tracker) we will use the same formatting as for the Bugzilla that already contains Aditional info section. 
+
+**solution**
+The field 'Additional information' will NOT be used to store URLs to another servers because there will be a new custom field to store URLs to another servers. (see http://lists.centos.org/pipermail/centos-devel/2014-November/012370.html). Field 'Additional information' in the MantisBT will be used to store section 'Additional info' from the Bugzilla's 'Description' field.
+
+
+The default formatting for Bugzilla Description field is follows:
 ```
 Description of problem:: %bare_comment
 
@@ -213,9 +219,6 @@ Truncated backtrace:
 Thread no. 1 (1 frames)
  #0 f at will_stackoverflow.c:5
 ```
-
-**final solution**
-The field 'Additional information' will NOT be used to store URLs to another servers because there will be a new custom field to store URLs to another servers. (see http://lists.centos.org/pipermail/centos-devel/2014-November/012370.html). Field 'Additional information' in the MantisBT will be used to store section 'Additional info' from the Bugzilla's 'Description' field.
 
 * Step To Reproduce
 In the Bugzilla is not used Step to reproduce description so we do not use the 'Step To Reproduce' field in the MantisBT too.
