@@ -197,25 +197,6 @@ type:           CCpp
 uid:            1000
 
 Truncated backtrace:
-Description of problem:
-ABRT testing - ignore this bug
-
-Version-Release number of selected component:
-will-crash-0.8-1.fc21
-
-Additional info:
-reporter:       libreport-2.3.0.7.g0f59
-backtrace_rating: 4
-cmdline:        will_stackoverflow
-crash_function: f
-executable:     /usr/bin/will_stackoverflow
-kernel:         3.17.1-302.fc21.x86_64
-machineid:      17e2b5f4e9851bb8d8796b68bc055af9132db3d76605d8219845bf18bbf9b67b
-runlevel:       N 3
-type:           CCpp
-uid:            1000
-
-Truncated backtrace:
 Thread no. 1 (1 frames)
  #0 f at will_stackoverflow.c:5
 ```
