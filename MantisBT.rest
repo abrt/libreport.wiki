@@ -1,6 +1,6 @@
 MantisBT reporter
 *****************
-
+~~kkkk~~
 Function of the MantisBT reporter has to be similar to function of the
 reporter-bugzilla. Therefore, in the first part it is described how the reporter-bugzilla works.
 
@@ -47,6 +47,9 @@ In MantisBT SOAP API are only defined methods to filter report issues based on p
 
 Ad 2
 It is possible to define a custom field (e.g. 'Abrt Hash') or use an existing field 'Additional Information'. In the first case it is necessaru to negotiate with CentOS BT added this custom field. In the second case the 'Additional information' field is sometime used for other purposes. For example are there some url, versions of other packages that were used in crash time, some bash commands.
+
+**Solusion**
+Adding some useful plugins to the MantisBT which will provide the required functionality. It is add custom field to store abrt duphash and add search method which provide search by the duphash within all MantisBT issues. See: http://lists.centos.org/pipermail/centos-devel/2014-November/012370.html
 
 Create a new report issue
 -------------------------
