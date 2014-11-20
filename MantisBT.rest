@@ -69,12 +69,13 @@ To create MantisBT issue is required to enter these dates:
 
 * ``Summary`` - Format of this field is defined by the format configuration file stored in the ``/etc/libreport/plugins/``. For example, summary format for Bugzilla is defined in the ``/etc/libreport/plugins/bugzilla_format.conf``. ABRT dd (for Bugzilla): pkg_name, crash_function, reason
 
-* ``Description`` - Content of this fields is similar to the Bugzilla field Description.
+* ``Description`` - Content of this fields is similar to the Bugzilla field Description, Exception in this is section ``Additional info``. It will be stored in the ``Additional information`` field
 
 Optional fields
 ~~~~~~~~~~~~~~~
 It is possible to fill these following optional items:
 
+* ``Additional information`` - content of this field is defined in the formatting conf file
 * ``Platform`` - ABRT dd: architecture
 * ``OS`` - ABRT dd: related to NAME item from os_info
 * ``OS Version`` - ABRT dd: related to VERSION item from os_info
