@@ -18,3 +18,14 @@ This MantisBT plugin adds SOAP API method. In the case the plugin 1 is not insta
 
 For inspiration see:
   https://www.mantisbt.org/forums/viewtopic.php?f=4&t=4666&p=12038&hilit=soap+search#p12038
+
+Implementation
+==============
+Ad 1
+
+Custom field can be added by administrator using MantisBT GUI see:
+http://www.mantisbt.org/manual/admin.customize.html
+
+Ad 2
+
+TODO
