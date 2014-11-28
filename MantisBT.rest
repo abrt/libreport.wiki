@@ -259,3 +259,14 @@ There is no URL field in MantisBT like in the Bugzilla. There is a possibility u
 
 **solution**
 The field 'Additional information' will NOT be used to store URLs to another servers because there will be a new custom field to store URLs to another servers. (see http://lists.centos.org/pipermail/centos-devel/2014-November/012370.html).
+
+Implementation details
+----------------------
+SOAP/xml libraly
+~~~~~~~~~~~~~~~~
+There was a option to choose one of two following libraries:
+* csoap (libsoap) - http://csoap.sourceforge.net/
+* libxml2 - http://xmlsoft.org/
+
+``csoap`` isn't a standard library at RHEL and Fedora and this library is build on libxml2. Libreport is already using libxml2 so for creating SOAP API request will use the library libxml2.
+
