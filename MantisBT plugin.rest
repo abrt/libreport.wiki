@@ -24,8 +24,18 @@ Implementation
 Ad 1
 
 Custom field can be added by administrator using MantisBT GUI see:
+```
 http://www.mantisbt.org/manual/admin.customize.html
+```
 
 Ad 2
 
-TODO
+It has been written some patch (still not properly tested) which adds funcionality we need:
+```
+https://github.com/mhabrnal/mantisbt/commits/master
+```
+
+It not possible to add new SOAP API method as MantisBT plugin, so we are negotiating with MantisBT developers to find some possibility to add this method to MantisBT:
+```
+http://sourceforge.net/p/mantisbt/mailman/message/33079295/
+```
