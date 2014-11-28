@@ -268,5 +268,5 @@ There was a option to choose one of two following libraries:
 * csoap (libsoap) - http://csoap.sourceforge.net/
 * libxml2 - http://xmlsoft.org/
 
-``csoap`` isn't a standard library at RHEL and Fedora and this library is build on libxml2. Libreport is already using libxml2 so for creating SOAP API request will use the library libxml2.
+``csoap`` isn't a standard library at RHEL and Fedora and this library is built on libxml2. Libreport is already using libxml2 so for creating SOAP API request will use the library libxml2.
 
