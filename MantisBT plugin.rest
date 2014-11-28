@@ -35,7 +35,7 @@ It has been written some patch (still not properly tested) which adds funcionali
 https://github.com/mhabrnal/mantisbt/commits/master
 ```
 
-It not possible to add new SOAP API method as MantisBT plugin, so we are negotiating with MantisBT developers to find some possibility to add this method to MantisBT:
+It not possible to add a new SOAP API method as MantisBT plugin (http://www.mantisbt.org/wiki/doku.php/mantisbt:soap_and_plugins), so we are negotiating with MantisBT developers to find some possibility to add this method to MantisBT:
 ```
 http://sourceforge.net/p/mantisbt/mailman/message/33079295/
 ```
