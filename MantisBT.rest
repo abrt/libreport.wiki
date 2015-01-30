@@ -4,6 +4,11 @@ MantisBT reporter
 Function of MantisBT reporter has to be similar to function of the
 reporter-bugzilla. Therefore, in the first part it is described how the reporter-bugzilla works.
 
+**CentOS-7 reporter-mantisbt Repo**
+```
+https://copr.fedoraproject.org/coprs/mhabrnal/abrt-centos/repo/epel-7/mhabrnal-abrt-centos-epel-7.repo
+```
+
 How the reporter-bugzilla works
 ===============================
 The reporter-bugzilla searches for potential duplicate reports by looking for a
@@ -269,4 +274,3 @@ There was a option to choose one of two following libraries:
 * libxml2 - http://xmlsoft.org/
 
 ``csoap`` isn't a standard library at RHEL and Fedora and this library is built on libxml2. Libreport is already using libxml2 so for creating SOAP API request will use the library libxml2.
-
