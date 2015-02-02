@@ -33,6 +33,8 @@ https://copr.fedoraproject.org/coprs/mhabrnal/abrt-centos/repo/epel-7/mhabrnal-a
 ***Note:***
 For generating backtrace on the retrace server it's necessary to define following in /etc/os-release:
 ```
+CENTOS_MANTISBT_PROJECT = "CentOS-7"
+CENTOS_MANTISBT_PROJECT_VERSION = 7
 REDHAT_SUPPORT_PRODUCT="centos"
 REDHAT_SUPPORT_PRODUCT_VERSION=7
 ```
