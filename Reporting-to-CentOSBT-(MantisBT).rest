@@ -1,6 +1,6 @@
 Configure MantisBT
 ******************
-To ensure proper functionality of the reporter-mantisbt is need to configure MantisBT. It is necessary to have the latest version of the MantisBT with SOAP API methods which allows searching within issues. The next step is define a two custom fields. 
+To ensure the proper functionality of the reporter-mantisbt it is need to configure MantisBT. It is necessary to have the latest version of the MantisBT with SOAP API methods which allows searching within issues. The next step is to define a two custom fields. 
 
 Installing the required MantisBT
 ================================
@@ -25,13 +25,13 @@ Another thing that needs to be done is configure the two custom fields ('abrt_ha
 
 abrt-centos
 ===========
-The latest version of the abrt-centos reporting plugin (for CentOS-7) is available in the following repo:
+The latest version of the ABRT CentOS reporting plugin (for CentOS-7) is available in the following repo:
 ```
 https://copr.fedoraproject.org/coprs/mhabrnal/abrt-centos/repo/epel-7/mhabrnal-abrt-centos-epel-7.repo
 ```
 
 ***Note:***
-For generating backtrace on the backrtace server it's necessary to define following in /etc/os-release:
+For generating backtrace on the retrace server it's necessary to define following in /etc/os-release:
 ```
 REDHAT_SUPPORT_PRODUCT="centos"
 REDHAT_SUPPORT_PRODUCT_VERSION=7
