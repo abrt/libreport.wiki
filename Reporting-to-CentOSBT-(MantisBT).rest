@@ -37,10 +37,10 @@ https://copr.fedoraproject.org/coprs/mhabrnal/abrt-centos/repo/epel-7/mhabrnal-a
 **Note:**
 It's necessary to define following in /etc/os-release:
 ```
-CENTOS_MANTISBT_PROJECT = "CentOS-7"
-CENTOS_MANTISBT_PROJECT_VERSION = "7"
-REDHAT_SUPPORT_PRODUCT = "centos"
-REDHAT_SUPPORT_PRODUCT_VERSION = "7"
+CENTOS_MANTISBT_PROJECT="CentOS-7"
+CENTOS_MANTISBT_PROJECT_VERSION="7"
+REDHAT_SUPPORT_PRODUCT="centos"
+REDHAT_SUPPORT_PRODUCT_VERSION="7"
 ```
 **CENTOS_MANTISBT_PROJECT** and **CENTOS_MANTISBT_PROJECT_VERSION** specifies project and project version in MantisBT. It can be defined in ``/etc/libreport/plugins/mantisbt.conf`` (configuration options: *Project*, *ProjectVersion*).
 
