@@ -4,17 +4,20 @@ To ensure the proper functionality of the reporter-mantisbt it is need to config
 
 Installing the required MantisBT
 ================================
-Download the developer version of the MantisBT:
+The first way is install the latest version of MantisBT from github repository:
+https://github.com/mantisbt/mantisbt
+
+The second way (the easier one for me) is download a developer version of the MantisBT:
 http://sourceforge.net/projects/mantisbt/files/mantis-development/1.3.0-beta.1/
 
-Apply patch which ships the SOAP API searching methods:
-https://github.com/mantisbt/mantisbt/pull/560
-
-How to install mantis is described in the following link:
+Install the developer version:
 https://github.com/abrt/libreport/wiki/Installing-MantisBT
 
-The latest version with searching SOAP API methods is available on MantisBT github repository:
-https://github.com/mantisbt/mantisbt
+and actualize three files from git hub MantisBT master branch (https://github.com/mantisbt/mantisbt)
+
+* ``mantisbt/api/soap/mantisconnect.wsdl``
+* ``mantisbt/api/soap/mc_filter_api.php``
+* ``mantisbt/api/soap/mc_issue_api.php``
 
 Add the custom fields
 =============================
@@ -42,7 +45,7 @@ REDHAT_SUPPORT_PRODUCT_VERSION="7"
 
 How to test reporting
 =====================
-* The first step is set URL to the MantisBT (in gnome-abrt: Prefereces -> CentOS Bug Tracker -> Configure -> Advanced -> CentOS Bug Tracker URL).
+* The first step is set URL to the MantisBT (**in gnome-abrt**: ``Prefereces -> CentOS Bug Tracker -> Configure -> Advanced -> CentOS Bug Tracker URL``).
 
 * make a problem
   ```
