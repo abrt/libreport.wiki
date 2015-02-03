@@ -23,9 +23,11 @@ The latest version with searching SOAP API methods is available on MantisBT gith
 https://github.com/mantisbt/mantisbt
 ```
 
-Configuring the custom fields
+Add the custom fields
 =============================
-Another thing that needs to be done is configure the two custom fields ('abrt_hash' and 'URL'). Custom field can be defined in Manage section in the MantisBT (Manage->Manage Custom Field). Both of the fields are string type.
+Another thing that needs to be done is add the two custom fields ('abrt_hash' and 'URL'). Custom field can be defined in Manage section in the MantisBT (Manage->Manage Custom Field). Both of the fields are string type.
+
+For more details why the fields need to be added, their meaning see etc. see ``https://github.com/abrt/libreport/wiki/MantisBT#how-the-reporter-bugzilla-works``
 
 abrt-centos
 ===========
