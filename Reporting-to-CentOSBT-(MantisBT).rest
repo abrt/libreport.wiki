@@ -18,6 +18,10 @@ How to install mantis is described in the following link:
 ```
 https://github.com/abrt/libreport/wiki/Installing-MantisBT
 ```
+The latest version with searching SOAP API methods is available on MantisBT github repository:
+```
+https://github.com/mantisbt/mantisbt
+```
 
 Configuring the custom fields
 =============================
@@ -40,7 +44,7 @@ REDHAT_SUPPORT_PRODUCT_VERSION = "7"
 ```
 **CENTOS_MANTISBT_PROJECT** and **CENTOS_MANTISBT_PROJECT_VERSION** specifies project and project version in MantisBT. It can be defined in ``/etc/libreport/plugins/mantisbt.conf`` (configuration options: *Project*, *ProjectVersion*).
 
-**REDHAT_SUPPORT_PRODUCT** and **REDHAT_SUPPORT_PRODUCT_VERSION** says to retrace server which OS and OS version your box is.
+**REDHAT_SUPPORT_PRODUCT** and **REDHAT_SUPPORT_PRODUCT_VERSION** says to retrace server which OS and OS version your box is. (see https://fedorahosted.org/abrt/wiki/AbrtRetraceServer)
 
 How to test reporting
 =====================
