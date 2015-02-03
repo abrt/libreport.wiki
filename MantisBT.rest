@@ -12,14 +12,14 @@ https://copr.fedoraproject.org/coprs/mhabrnal/abrt-centos/repo/epel-7/mhabrnal-a
 How the reporter-bugzilla works
 ===============================
 The reporter-bugzilla searches for potential duplicate reports by looking for a
-bug report with matching 'Component', 'Product' and 'Whiteboard'
-equals to 'abrt_hash:$(duphash)'. In the case there were found some potential
-duplicates, 'Product version' is added to the query parameters and another
+bug report with matching ``Component``, ``Product`` and ``Whiteboard``
+equals to ``abrt_hash:$(duphash)``. In the case there were found some potential
+duplicates, ``Product version`` is added to the query parameters and another
 search is performed. This second search returns a duplicate bug report if
-exists.  If no duplicate bug report exist the new bug report is created (id of
+exists. If no duplicate bug report exist the new bug report is created (id of
 duplicate report are attached as a comment to this new bug report).
-reporter-bugzilla can also fill the Bugzilla URL field with an URL to another
-bug tracker (e.g. ABRT Server report URL) (see --tracker command line
+``reporter-bugzilla`` can also fill the Bugzilla URL field with an URL to another
+bug tracker (e.g. ABRT Server report URL) (see ``--tracker`` command line
 argument) and add a new comments and attachments to the bug report.
 
 The main functions of the reporter-bugzilla
@@ -41,7 +41,7 @@ note: In MantisBT is a bug report named as a report issue.
 
 Find duplicate and potential duplicate report issues
 ---------------------------------------------------
-To find duplicate and potential duplicate report issues we need a function from Mantis SOAP API which is able to find desired report issues based on defined information (namely: 'Category', 'Project', 'OS Version' and abrt_hash:$(duphash)).
+To find duplicate and potential duplicate report issues we need a function from Mantis SOAP API which is able to find desired report issues based on defined information (namely: ``Category``, ``Project``, ``OS Version`` and ``abrt_hash:$(duphash)``).
 
 There are a few problems:
     1. There is no MantisBT SOAP API function for search by defined parameters.
