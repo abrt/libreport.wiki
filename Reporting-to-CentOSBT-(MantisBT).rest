@@ -38,9 +38,9 @@ CENTOS_MANTISBT_PROJECT_VERSION = "7"
 REDHAT_SUPPORT_PRODUCT = "centos"
 REDHAT_SUPPORT_PRODUCT_VERSION = "7"
 ```
-CENTOS_MANTISBT_PROJECT and CENTOS_MANTISBT_PROJECT_VERSION specifies project and project version in MantisBT. It can be defined in /etc/libreport/plugins/mantisbt.conf (items: Project, ProjectVersion).
+**CENTOS_MANTISBT_PROJECT** and **CENTOS_MANTISBT_PROJECT_VERSION** specifies project and project version in MantisBT. It can be defined in ``/etc/libreport/plugins/mantisbt.conf`` (configuration options: *Project*, *ProjectVersion*).
 
-REDHAT_SUPPORT_PRODUCT and REDHAT_SUPPORT_PRODUCT_VERSION says to retrace server which OS and OS version is it.
+**REDHAT_SUPPORT_PRODUCT** and **REDHAT_SUPPORT_PRODUCT_VERSION** says to retrace server which OS and OS version your box is.
 
 How to test reporting
 =====================
