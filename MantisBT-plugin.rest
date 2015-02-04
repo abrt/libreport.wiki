@@ -1,47 +1,45 @@
 MantisBT plugin
 ***************
-See 
-    http://lists.centos.org/pipermail/centos-devel/2014-November/012370.html
+See
 
-To ensure a similar functionality as the reporter-bugzilla is necessary to create two plugins to the MantisBT:
+- http://lists.centos.org/pipermail/centos-devel/2014-November/012370.html
 
-1. Add custom fields (abrt_hash and URL)
+To ensure a similar functionality as the reporter-bugzilla it is necessary to create two plugins to the MantisBT:
+
+1. Add fields (abrt_hash and URL)
 2. Add SOAP API method for searching within MantisBT issues by specified parameters
 
 **Ad 1**
 
-This MantisBT plugin adds two custom field that are necessary to ensure proper functionality of reporter-       mantisbt. It must be simple to add another cunstom field.
+This MantisBT plugin should add two new field that are necessary to ensure proper functionality of reporter-mantisbt. The plugin must allow adding another fields.
 
 **Ad 2**
 
 This MantisBT plugin adds SOAP API method. In the case the plugin 1 is not installed the search method provides searching through all the standard MantisBT's fields. In the case the plugin 1 is installed it is possible to search also by those added custom fields. 
 
 For inspiration see:
-  https://www.mantisbt.org/forums/viewtopic.php?f=4&t=4666&p=12038&hilit=soap+search#p12038
+
+- https://www.mantisbt.org/forums/viewtopic.php?f=4&t=4666&p=12038&hilit=soap+search#p12038
 
 Conclusion
 ==========
 **Ad 1**
 
-Custom field can be added by administrator using MantisBT GUI see:
-```
-http://www.mantisbt.org/manual/admin.customize.html
-```
+The required fields can be added as *Custom fields* by administrator through MantisBT GUI see:
+
+- http://www.mantisbt.org/manual/admin.customize.html
 
 **Ad 2**
 
-It not possible to add a new SOAP API method as MantisBT plugin (http://www.mantisbt.org/wiki/doku.php/mantisbt:soap_and_plugins), so we are negotiating with MantisBT developers to find some possibility to add this method to MantisBT:
-```
-http://sourceforge.net/p/mantisbt/mailman/message/33079295/
-http://sourceforge.net/p/mantisbt/mailman/message/33125916/
-```
+It is not possible to add a new SOAP API method as MantisBT plugin (http://www.mantisbt.org/wiki/doku.php/mantisbt:soap_and_plugins), so we are negotiating with MantisBT developers to find some possibility to add this method to MantisBT:
 
-It has been created Pull request to MantisBT with ships this plugin (merged):
-```
-https://github.com/mantisbt/mantisbt/pull/560
-```
+- http://sourceforge.net/p/mantisbt/mailman/message/33079295/
+- http://sourceforge.net/p/mantisbt/mailman/message/33125916/
 
-MantisBT with SOAP API searching methods is available in the mantisbt master branch. How to install this version see: 
-```
-https://github.com/abrt/libreport/wiki/Reporting-to-CentOSBT#installing-the-required-mantisbt
-```
+It has been created Pull request to MantisBT which ships this *"plugin"* (merged):
+
+- https://github.com/mantisbt/mantisbt/pull/560
+
+MantisBT with SOAP API searching methods is available in the mantisbt master branch. How to install this version see:
+
+- https://github.com/abrt/libreport/wiki/Reporting-to-CentOSBT#installing-the-required-mantisbt
