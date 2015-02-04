@@ -45,17 +45,7 @@ REDHAT_SUPPORT_PRODUCT_VERSION="7"
 
 How to test reporting
 =====================
-* Install ``will-crash`` package from EPEL-7 repository (you can skip this step):
-  ```
-  # yum install epel
-  # yum install will-crash
-  ```
-
 * generate an artificial crash 
-  ```
-  $ will_segfault
-  ```
-  or
   ```
   $ sleep 1000 &
   $ kill -SIGSEGV %%
