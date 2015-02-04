@@ -45,6 +45,17 @@ REDHAT_SUPPORT_PRODUCT_VERSION="7"
 
 How to test reporting
 =====================
+In the case the abrt isn't installed you can do it as follow
+```
+$ sudo yum install abrt-desktop
+```
+
+or for usage abrt from command line as follow
+```
+$ sudo yum install abrt-cli
+```
+
+
 * generate an artificial crash 
   ```
   $ sleep 1000 &
