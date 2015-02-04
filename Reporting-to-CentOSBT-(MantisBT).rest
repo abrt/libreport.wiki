@@ -21,7 +21,7 @@ and actualize three files from git hub MantisBT master branch (https://github.co
 
 Add the custom fields
 =============================
-Another thing that needs to be done is adding two custom fields (``abrt_hash`` and ``URL``). Custom field can be defined in Manage section in the MantisBT (Manage->Manage Custom Field). Both of the fields are string type.
+Another thing that needs to be done is adding two custom fields (``abrt_hash`` and ``URL``). Custom field can be defined in Manage section in the MantisBT (``Manage->Manage Custom Field``). Both of the fields are string type.
 
 For more details why the fields need to be added, their meaning etc. see https://github.com/abrt/libreport/wiki/MantisBT#how-the-reporter-bugzilla-works 
 
@@ -45,7 +45,8 @@ REDHAT_SUPPORT_PRODUCT_VERSION="7"
 
 How to test reporting
 =====================
-* The first step is set URL to the MantisBT (**in gnome-abrt**: ``Prefereces -> CentOS Bug Tracker -> Configure -> Advanced -> CentOS Bug Tracker URL``).
+* The first step is set URL to the MantisBT 
+(**in gnome-abrt**: ``Prefereces -> CentOS Bug Tracker -> Configure -> Advanced -> CentOS Bug Tracker URL``).
 
 * make a problem
   ```
@@ -58,4 +59,4 @@ How to test reporting
   $ kill -SIGSEGV %%
   ```
 
-* report the problem via gnome-abrt
+* report the problem via **gnome-abrt**
