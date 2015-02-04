@@ -74,8 +74,8 @@ How to test reporting
 
 * a new window should appear and you should see two buttons
 
-  - CentOS Bug Tracker
-  - Red Hat Support
+  - Report to CentOS Bug Tracker
+  - Report to Red Hat Customer Portal
   ```
   If you want to get rid of the second button and start reporting to CentOS Bug Tracker immediately, remove libreport-rhel package
   ```
