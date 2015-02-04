@@ -45,12 +45,14 @@ REDHAT_SUPPORT_PRODUCT_VERSION="7"
 
 How to test reporting
 =====================
-* The first step is set URL to the MantisBT 
-(**in gnome-abrt**: ``Prefereces -> CentOS Bug Tracker -> Configure -> Advanced -> CentOS Bug Tracker URL``).
-
-* make a problem
+* Install ``will-crash`` package from EPEL-7 repository (you can skip this step):
   ```
-  (package will-crash)
+  # yum install epel
+  # yum install will-crash
+  ```
+
+* generate an artificial crash 
+  ```
   $ will_segfault
   ```
   or
@@ -59,4 +61,25 @@ How to test reporting
   $ kill -SIGSEGV %%
   ```
 
-* report the problem via **gnome-abrt**
+* wait until a notification bubble appears
+
+* run **gnome-abrt** or find **Automatic Bug Reporting Tool** in the list of applications
+
+* update URL to the bug tracker server that runs the required version of MantisBT
+  ```
+  Prefereces -> CentOS Bug Tracker -> Configure -> Advanced -> CentOS Bug Tracker URL
+  ```
+
+* single out the problem entry in the left panel and click the *Report* button
+
+* a new window should appear and you should see two buttons
+
+  - CentOS Bug Tracker
+  - Red Hat Support
+  ```
+  If you want to get rid of the second button and start reporting to CentOS Bug Tracker immediately, remove libreport-rhel package
+  ```
+
+* click the first button and follow the instruction in the reporting window
+
+* that's all :)
