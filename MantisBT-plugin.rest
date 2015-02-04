@@ -43,5 +43,5 @@ https://github.com/mantisbt/mantisbt/pull/560
 
 MantisBT with SOAP API searching methods is available in the mantisbt master branch. How to install this version see: 
 ```
-https://github.com/abrt/libreport/wiki/Reporting-to-CentOSBT-(MantisBT)#installing-the-required-mantisbt
+https://github.com/abrt/libreport/wiki/Reporting-to-CentOSBT#installing-the-required-mantisbt
 ```
