@@ -20,7 +20,7 @@ In mantisbt root directory run:
 ```
 
 * Add the custom fields
-  
+  https://github.com/abrt/libreport/wiki/Reporting-to-CentOSBT#add-the-custom-fields
 
 Installing mantisbt-1.3.beta.1
 ==============================
