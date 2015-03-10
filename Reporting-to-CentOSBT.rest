@@ -68,15 +68,16 @@ Workflow for reporting
 
 If you report a crash (either via gnome-abrt or abrt-cli report) the workflow is the following:
 
-1. send an uReport [1] to FAF server [2] - the FAF server returns whether the crash has already been reported and also might return some kind of a solution text. (For example http://bugs.centos.org/view.php?id=8290).
+1. send an uReport [1] to FAF server (http://retrace.fedoraproject.org/faf/) [2] - the FAF server returns whether the crash has already been reported and also might return some kind of a solution text. (For example http://bugs.centos.org/view.php?id=8290).
 
 2. check the response from the FAF server - Display the information returned to the reporter and terminate the reporting process in case there is a bug report for the crash; otherwise continue with the 3rd step
+
 3. generate backtrace from coredump
 
-  a. send coredump to retrace server [3] - The Retrace server sends back backtrace
+  a. send coredump to retrace server (http://retrace.fedoraproject.org/) [3] - The Retrace server sends backtrace back to the reporter
   b. download all required debuginfo packages (it might be GiBs of data) and generate backtrace locally
 
-4. report the crash to bug tracker [4] - Create a new issue in bugs.centos.org system, if a duplicate issue exists, add a note to the original issue instead (attach a *"better"* backtrace if available)
+4. report the crash to CentOS Bug Tracker (http://bugs.centos.org/) [4] - Create a new issue in the bug tracking system. If a duplicate issue exists, add a note to the original issue instead (attach a *"better"* backtrace if available). The duplicate case can happen only if there was an problem on the FAF server.
 
 - [1] https://github.com/abrt/faf/wiki/uReport
 - [2] https://github.com/abrt/faf/wiki
