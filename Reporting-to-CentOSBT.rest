@@ -2,7 +2,7 @@ Configure MantisBT
 ******************
 To ensure the proper functionality of the reporter-mantisbt it is need to configure MantisBT. It is necessary to have the latest version of the MantisBT with SOAP API methods which allows searching within issues. The next step is to define two custom fields. 
 
-Installing mantisbr-1.2.18
+Installing mantisbt-1.2.18
 ==========================
 * Download mantisbt-1.2.18 from official web page: 
   https://www.mantisbt.org/download.php
