@@ -86,6 +86,8 @@ If an user reports a crash (either via *gnome-abrt* or *abrt-cli* report) the wo
 - [3] http://fedoraproject.org/wiki/Features/RetraceServer
 - [4] https://github.com/abrt/libreport/wiki/MantisBT
 
+For more detailed information see https://github.com/abrt/abrt/wiki/ABRT-workflow.
+
 How to test reporting
 =====================
 In the case the abrt isn't installed you can do it as follow
