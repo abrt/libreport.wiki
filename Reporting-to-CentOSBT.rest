@@ -63,6 +63,26 @@ REDHAT_SUPPORT_PRODUCT_VERSION="7"
 
 ``REDHAT_SUPPORT_PRODUCT`` and ``REDHAT_SUPPORT_PRODUCT_VERSION`` says to retrace server which OS and OS version your box is. (for more details about retrace server see https://fedorahosted.org/abrt/wiki/AbrtRetraceServer)
 
+Workflow for reporting
+======================
+
+If you report a crash (either via gnome-abrt or abrt-cli report) the workflow is the following:
+
+1. send an uReport [1] to FAF server [2] - the FAF server returns whether the crash has already been reported and also might return some kind of a solution text. (For example http://bugs.centos.org/view.php?id=8290).
+
+2. check the response from the FAF server - Display the information returned to the reporter and terminate the reporting process in case there is a bug report for the crash; otherwise continue with the 3rd step
+3. generate backtrace from coredump
+
+  a. send coredump to retrace server [3] - The Retrace server sends back backtrace
+  b. download all required debuginfo packages (it might be GiBs of data) and generate backtrace locally
+
+4. report the crash to bug tracker [4] - Create a new issue in bugs.centos.org system, if a duplicate issue exists, add a note to the original issue instead (attach a *"better"* backtrace if available)
+
+- [1] https://github.com/abrt/faf/wiki/uReport
+- [2] https://github.com/abrt/faf/wiki
+- [3] http://fedoraproject.org/wiki/Features/RetraceServer
+- [4] https://github.com/abrt/libreport/wiki/MantisBT
+
 How to test reporting
 =====================
 In the case the abrt isn't installed you can do it as follow
