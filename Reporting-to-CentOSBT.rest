@@ -70,7 +70,7 @@ If you report a crash (either via *gnome-abrt* or *abrt-cli* report) the workflo
 
 1. send a uReport [1] to FAF server (http://retrace.fedoraproject.org/faf/) [2] - the FAF server returns whether the crash has already been reported and also might return some kind of a solution text. (For example http://bugs.centos.org/view.php?id=8290).
 
-2. check the response from the FAF server - Display the information returned to the reporter and terminate the reporting process in case there is a bug report for the crash; otherwise continue with the 3rd step
+2. the reporting client checks the response from the FAF server - Display the information returned to the reporter and terminate the reporting process in case there is a bug report for the crash; otherwise continue with the 3rd step
 
 3. generate backtrace from coredump
 
