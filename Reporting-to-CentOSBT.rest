@@ -77,7 +77,7 @@ If an user reports a crash (either via *gnome-abrt* or *abrt-cli* report) the wo
   a. the reporting client sends coredump to retrace server (http://retrace.fedoraproject.org/) [3] - the Retrace server sends backtrace back to the reporter's machine
   b. the reporting client downloads all required debuginfo packages to the reporter's machine (it might be GiBs of data) and generates backtrace locally
 
-4. the reporter reviews the published data
+4. the reporter manually reviews the crash data and gives the reporting client an explicit permission to publish it
 
 5. the reporter via the reporting client reports the crash to CentOS Bug Tracker (http://bugs.centos.org/) [4] - the reporting client creates a new issue in the bug tracking system. If a duplicate issue exists, the reporting client adds a note to the original issue instead (attach a *"better"* backtrace if available). The duplicate case can happen only if there was a problem on the FAF server.
 
