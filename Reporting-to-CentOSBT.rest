@@ -74,8 +74,8 @@ If an user reports a crash (either via *gnome-abrt* or *abrt-cli* report) the wo
 
 3. the reporter via the reporting client generates backtrace from coredump
 
-  a. the reporting client sends coredump to retrace server (http://retrace.fedoraproject.org/) [3] - The Retrace server sends backtrace back to the reporter
-  b. the reporting client downloads all required debuginfo packages (it might be GiBs of data) and generates backtrace locally
+  a. the reporting client sends coredump to retrace server (http://retrace.fedoraproject.org/) [3] - the Retrace server sends backtrace back to the reporter's machine
+  b. the reporting client downloads all required debuginfo packages to the reporter's machine (it might be GiBs of data) and generates backtrace locally
 
 4. the reporter reviews the published data
 
