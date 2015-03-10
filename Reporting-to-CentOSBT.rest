@@ -79,7 +79,7 @@ If you report a crash (either via *gnome-abrt* or *abrt-cli* report) the workflo
 
 4. review the published data
 
-5. report the crash to CentOS Bug Tracker (http://bugs.centos.org/) [4] - Create a new issue in the bug tracking system. If a duplicate issue exists, the abrt client adds a note to the original issue instead (attach a *"better"* backtrace if available). The duplicate case can happen only if there was an problem on the FAF server.
+5. report the crash to CentOS Bug Tracker (http://bugs.centos.org/) [4] - Create a new issue in the bug tracking system. If a duplicate issue exists, the reporting client adds a note to the original issue instead (attach a *"better"* backtrace if available). The duplicate case can happen only if there was an problem on the FAF server.
 
 - [1] https://github.com/abrt/faf/wiki/uReport
 - [2] https://github.com/abrt/faf/wiki
