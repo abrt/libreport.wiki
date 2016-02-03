@@ -22,21 +22,17 @@ Solution
 EVENT=notify
   reporter-ureport     # sends uReport to QE FAF
   EC=$?
-
   # See  EXIT_STOP_EVENT_RUN in /usr/include/libreport/internal_libreport.h
   if [ $EC -eq 70 ]; then
    echo "Already reported problem:"
     cat reported_to
     exit 0
   fi
-
   if [ $EC -ne 0 ]; then
     exit $EC
   fi
-
   # upload dump dir to FTP server
   reporter-upload -u ftp://$URL_TO_FTP_SERVER || exit 1
-
   # link FAF report with uploaded dump dir
   reporter-ureport -A -r "upload" -L "URL" -T "url" || exit 1
 ```
