@@ -11,7 +11,8 @@ Solution
 
 ```
 EVENT=notify
-        reporter-ureport -u $URL_TO_QE_FAF_SERVER  # sends uReport to QE FAF
+        URL_FAF=$URL_TO_QE_FAF_SERVER
+        reporter-ureport -u $URL_FAF  # sends uReport to QE FAF
         EC=$?
         echo $EC
         # See  EXIT_STOP_EVENT_RUN in /usr/include/libreport/internal_libreport.h
@@ -26,7 +27,7 @@ EVENT=notify
         # upload dump dir to FTP server
         reporter-upload -u ftp://$URL_TO_FTP_SERVER || exit 1
         # link FAF report with uploaded dump dir
-        reporter-ureport -A -r "upload" -L "URL" -T "url" || exit 1
+        reporter-ureport -u $URL_FAF -A -r "upload" -L "URL" -T "url" || exit 1
 ```
 
 3. Set variable ``$URL_TO_QE_FAF_SERVER`` and ``$URL_TO_FTP_SERVER`` to right URLs
