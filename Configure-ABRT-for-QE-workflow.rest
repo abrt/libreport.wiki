@@ -6,7 +6,7 @@ QE workflow requires send uReport to QE FAF server (creates a FAF report, if not
 
 Solution
 ========
-1. Create a new conf file in ``/etc/libreport/plugins/`` (e.g. ``/etc/libreport/events.d/abrt_for_qe.conf``)
+1. Create a new conf file in ``/etc/libreport/events.d/`` (e.g. ``/etc/libreport/events.d/abrt_for_qe.conf``)
 2. Add event ``notify`` to the conf file with following content:
 
 ```
