@@ -6,7 +6,7 @@ QE workflow requires send uReport to QE FAF server (creates a FAF report, if not
 
 Solution
 ========
-1. Create a new conf file in ``/etc/libreport/plugins/`` (e.g. ``/etc/libreport/plugins/abrt_for_qe.conf``)
+1. Create a new conf file in ``/etc/libreport/plugins/`` (e.g. ``/etc/libreport/events.d/abrt_for_qe.conf``)
 2. Add event ``notify`` to the conf file with following content:
 
 ```
@@ -31,3 +31,11 @@ EVENT=notify
 ```
 
 3. Set variable ``$URL_TO_QE_FAF_SERVER`` and ``$URL_TO_FTP_SERVER`` to right URLs
+
+Extension
+=========
+In the case you want to attach another URL to the FAF report (e.g. URL to beaker task) just add following line to the conf file:
+
+```
+reporter-ureport -A -u $URL_FAF -l "$ATTACHED_URL" -T "url" || exit 1
+```
