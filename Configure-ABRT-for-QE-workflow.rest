@@ -11,6 +11,7 @@ Solution
 
 ```
 EVENT=notify
+        # uReport sending
         URL_FAF=$URL_TO_QE_FAF_SERVER
         reporter-ureport -u $URL_FAF  # sends uReport to QE FAF
         EC=$?
