@@ -15,7 +15,6 @@ EVENT=notify
         URL_FAF=$URL_TO_QE_FAF_SERVER
         reporter-ureport -u $URL_FAF  # sends uReport to QE FAF
         EC=$?
-        echo $EC
         # See  EXIT_STOP_EVENT_RUN in /usr/include/libreport/internal_libreport.h
         if [ $EC -eq 70 ]; then
                 echo "Already reported problem:"
