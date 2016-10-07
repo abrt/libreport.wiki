@@ -34,7 +34,7 @@ The first part (ABRT's problem report API)
 # %element% exists. [[...]] blocks can nest.
 #
 # Sections can be:
-# - %summary: bug summary format string.
+# - %summary: log message format string.
 # - text, double colon (::) and the list of comma-separated elements.
 #   Text can be empty (":: elem1, elem2, elem3" works),
 #   in this case "Text:" header line will be omitted.
@@ -58,7 +58,7 @@ The first part (ABRT's problem report API)
 #   If none of elements exists, the section will not be created.
 ```
 
-**Example:**
+**Example (name the formatting file as abrt_test_format.conf):**
 ```
 %summary:: Process %pid% (%executable%) crashed in %crash_function%()
 
@@ -67,7 +67,7 @@ The first part (ABRT's problem report API)
 ::%bare_%short_backtrace
 ```
 
-the summary part is used for main journal message. Others parts of the configuration file are assigned into PROBLEM_REPORT variable which has to take place in template of systemd catalog message.
+the summary part is used for main journal message. Others parts of the configuration file are assigned into PROBLEM_REPORT variable. If you can have the others parts in catalog messages, the PROBLEM_REPORT variable has to take place in template of systemd catalog message.
 
 The second part (systemd journal message formatting)
 ----------------------------------------------------
@@ -82,6 +82,31 @@ Documentation: man:abrt(1)
 @PROBLEM_REPORT@
 Use abrt command line tool for further analysis or reporting
 the problem to appropriate support site.
+```
+
+**Example of use**
+```
+$ reporter-systemd-journal --message-id 5ab0271ecf1941a2b89299716e880661 -F abrt_test_format.conf -d DUMP_DIRECTORY
+```
+
+Journal output for example above looks like folloving:
+```
+Process 15158 (will_segfault) crashed in crash()
+-- Subject: ABRT has detected crash of 
+-- Defined-By: ABRT
+-- Support: https://bugzilla.redhat.com/
+-- Documentation: man:abrt(1)
+-- 
+-- will_segfault killed by SIGSEGV
+-- 
+-- #1 crash in /usr/bin/will_segfault
+-- #2 varargs in /usr/bin/will_segfault
+-- #3 f in /usr/bin/will_segfault
+-- #4 callback in /usr/bin/will_segfault
+-- #5 call_me_back in /usr/lib64/libwillcrash.so.0.0.0
+-- 
+-- Use abrt command line tool for further analysis or reporting
+-- the problem to appropriate support site.
 ```
 
 Catalog messages example for each crash type
