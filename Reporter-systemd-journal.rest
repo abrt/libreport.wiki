@@ -10,7 +10,7 @@ Takes following arguments:
 -m, -message-id MESSAGEID - Catalog message id.
 -F FILE - Formatting file for catalog message. If the parameter is not set, reason element from problem dir is used as main log message.
 -d DIR - Problem dir.
---dump NONE|ESSENTIAL|FULL - fill journal fields with problem dir elements. If NONE. no fields will be filled (default). If ESSENTIAL, only the most important fields will be filled. If FULL, all text elements from problem dir will be filled.
+--dump NONE|ESSENTIAL|FULL - fill journal fields with text problem dir elements. If NONE, no fields will be filled (default). If ESSENTIAL, only the most important fields will be filled. If FULL, all text elements from problem dir will be filled.
 ```
 
 Messages formatting:
