@@ -3,15 +3,15 @@ Reporter systemd journal
 
 reporter-systemd-journal is shipped by libreport-plugin-systemd-journal.
 
-The tool reads problem directory DIR and sends catalog message with its details into systemd journal.
+The tool reads problem directory DIR and sends message with its details into systemd journal.
 
 Takes following arguments:
-
-**-m, -message-id MESSAGEID** - Catalog message id
-
-**-F FILE** - Formatting file for catalog message
-
-**-d DIR** - Problem dir
+```
+-m, -message-id MESSAGEID - Catalog message id.
+-F FILE - Formatting file for catalog message. If the parameter is not set, reason element from problem dir is used as main log message.
+-d DIR - Problem dir.
+--dump NONE|ESSENTIAL|FULL - fill journal fields with problem dir elements. If NONE. no fields will be filled (default). If ESSENTIAL, only the most important fields will be filled. If FULL, all text elements from problem dir will be filled.
+```
 
 Messages formatting:
 --------------------
