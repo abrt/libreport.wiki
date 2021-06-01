@@ -4,7 +4,7 @@
         2. If any interfaces have been added, removed, or changed since the last update, increment current, and set revision to 0.
         3. If any interfaces have been added since the last public release, then increment age.
         4. If any interfaces have been removed or changed since the last public release, then set age to 0. 
-2. Write release notes in `CHANGELOG.md`
+2. Write release notes in `CHANGELOG.md` and stage it for commit.
 3. Run `tito tag --use-version=x.y.z`, where  
     `x = x + 1; y = 0; z = 0` for __major__ releases (significant changes/new features, backwards compatibility is essentially broken)  
     `y = y + 1; z = 0` for __minor__ releases (backwards-compatible changes/features)  
