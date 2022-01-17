@@ -16,6 +16,6 @@
 6. Build packages for Fedora:  
     `$ packit build --dist-git-branch=fedora-all`
     * If there’s need to build in a side tag, then `packit build` also accepts `--koji-target`; pass the tag name you get from e.g. `fedpkg request-side-tag --base-tag=f32-build` (the base tag will vary for each Fedora version)
-    * If `packit` tracebacks on you, try uninstalling `python3-gdal`. There's long been a conflict between this package and `python3-org`, which packit is using.
+    * If `packit` tracebacks on you, try uninstalling `python3-gdal`. There's long been a conflict between this package and `python3-ogr`, which packit is using.
 7. Create an update in Bodhi:  
     `$ packit create-update --dist-git-branch=fedora-all …` (pass other arguments as needed, e.g. `--update-notes` and `--update-type`)
