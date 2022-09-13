@@ -14,7 +14,7 @@
     * A new tag being pushed triggers [a GitHub Actions workflow](https://github.com/abrt/libreport/actions), resulting in [a new release](https://github.com/abrt/libreport/releases) being created
         * A new release being created triggers a [Packit-as-a-Service](https://github.com/packit-service/packit-service) job, resulting in pull requests being created in [dist-git](https://src.fedoraproject.org/rpms/libreport) for all active branches - review and merge them
 6. Build packages for Fedora:  
-    `$ packit build in-koji --dist-git-branch=fedora-all`
+    `$ packit build in-koji --dist-git-branches=fedora-all`
     * If there’s need to build in a side tag, then `packit build` also accepts `--koji-target`; pass the tag name you get from e.g. `fedpkg request-side-tag --base-tag=f32-build` (the base tag will vary for each Fedora version)
     * If `packit` tracebacks on you, try uninstalling `python3-gdal`. There's long been a conflict between this package and `python3-ogr`, which packit is using.
 7. Create an update in Bodhi:  
